@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-med-primary: #1A3C5E;
+  --color-med-primary-light: #2E6DA4;
+  --color-med-secondary: #0F9B8E;
+  --color-med-accent: #F5A623;
+  --color-med-bg: #F4F6F9;
+  --color-med-surface: #FFFFFF;
+  --color-med-text: #1C2B3A;
+  --color-med-text-muted: #6B7A8D;
+  --color-med-pacs: #0D1117;
+  --color-med-error: #D94F4F;
+  --color-med-success: #2E9C6A;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+body {
+  background-color: var(--color-med-bg);
+  color: var(--color-med-text);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.05);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(107, 122, 141, 0.3);
+  border-radius: 4px;
+}
+
+.pacs-canvas-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
